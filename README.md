@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mehroo Beauty Salon Website (سایت سالن زیبایی مه‌رو)
 
 A minimal, responsive, right-to-left (RTL) Persian website for a fictional beauty salon. It is a single static HTML page with no framework and no build step. Built as a portfolio project.
@@ -54,3 +55,7 @@ A minimal, responsive, right-to-left (RTL) Persian website for a fictional beaut
 **اجرا:** فایل `salon.html` را در مرورگر باز کنید.
 
 **نکته:** همه‌ی اطلاعات (نام سالن، تیم، قیمت‌ها، آدرس و نظرات) فرضی است و فرم رزرو جایی داده ذخیره نمی‌کند.
+=======
+# Beauty-Salon-website
+A minimal, responsive Persian (RTL) beauty salon website built with plain HTML, CSS and JavaScript. Includes services and prices, gallery, team, reviews and a booking form.
+>>>>>>> 05c8d5650dc84dd348606fff02c7e7cbc50b3f8c

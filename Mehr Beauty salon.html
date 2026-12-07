@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سالن زیبایی مه‌رو</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf8f3;--sand:#efe6d8;--line:#ddd0bc;--ink:#2f2a24;--muted:#7a6f62;--accent:#6b5a45;--on-accent:#fbf8f3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1a16;--sand:#2a251f;--line:#40382e;--ink:#f1e9dc;--muted:#b3a692;--accent:#d8c4a3;--on-accent:#1d1a16}}
+:root[data-theme="dark"]{--bg:#1d1a16;--sand:#2a251f;--line:#40382e;--ink:#f1e9dc;--muted:#b3a692;--accent:#d8c4a3;--on-accent:#1d1a16}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.9;font-weight:400}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-weight:800;font-size:1.3rem;text-decoration:none}
+nav{display:flex;gap:22px;flex-wrap:wrap;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:56px 0 80px}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.25;font-weight:800;margin:0 0 18px}
+.hero p{color:var(--muted);max-width:30em;margin:0 0 28px;font-weight:300;font-size:1.05rem}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);border:0;border-radius:999px;padding:12px 30px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.arch{aspect-ratio:3/4;border-radius:999px 999px 24px 24px;background:linear-gradient(160deg,var(--sand),#d9c6a8 70%);position:relative;overflow:hidden;max-width:340px;margin-inline:auto;width:100%}
+.arch::after{content:"";position:absolute;inset:auto 18% 12% 18%;height:46%;border-radius:999px 999px 0 0;background:var(--bg);opacity:.55}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:1.9rem;font-weight:800;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 36px;font-weight:300}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.cols h3{font-size:1.05rem;margin:0 0 10px;color:var(--accent)}
+.price{list-style:none;margin:0;padding:0}
+.price li{display:flex;align-items:baseline;gap:8px;padding:6px 0}
+.price li::after{content:"";order:2;flex:1;border-bottom:1px dotted var(--line);align-self:flex-end;margin-bottom:8px}
+.price span:first-child{order:1}.price span:last-child{order:3;color:var(--muted);white-space:nowrap;font-size:.92rem}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tile{aspect-ratio:1;border-radius:14px;display:flex;align-items:flex-end;padding:14px;font-size:.9rem;font-weight:600;color:#2f2a24}
+.t1{background:linear-gradient(145deg,#e9d9c0,#cdb593)}.t2{background:linear-gradient(145deg,#f1e6d7,#dccbb3)}.t3{background:linear-gradient(145deg,#d9c6a8,#b99f7c)}
+.t4{background:linear-gradient(145deg,#efe2cf,#e0cdb0)}.t5{background:linear-gradient(145deg,#e4d3b9,#c4ab88)}.t6{background:linear-gradient(145deg,#f4ebdd,#e2d2ba)}
+.tile:nth-child(2),.tile:nth-child(5){border-radius:999px 999px 14px 14px}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.person{text-align:center}
+.avatar{width:96px;height:96px;margin:0 auto 12px;border-radius:50%;background:var(--sand);border:1px solid var(--line);display:grid;place-items:center;font-size:1.8rem;font-weight:800;color:var(--accent)}
+.person b{display:block}.person small{color:var(--muted)}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+blockquote{margin:0;padding:0 18px 0 0;border-inline-start:2px solid var(--accent);border-right:2px solid var(--accent);border-left:0}
+blockquote p{margin:0 0 8px}blockquote footer{color:var(--muted);font-size:.9rem}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:680px}
+label{display:grid;gap:4px;font-size:.92rem;color:var(--muted)}
+input,select{font:inherit;color:var(--ink);background:var(--sand);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+.full{grid-column:1/-1}
+#msg{grid-column:1/-1;min-height:1.9em;margin:0}
+#msg.ok{color:var(--accent);font-weight:600}#msg.err{color:#b3402f}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact p{margin:0 0 6px}
+footer.site{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.88rem;text-align:center}
+@media (max-width:760px){.hero,.contact{grid-template-columns:1fr}.cols,.rev{grid-template-columns:1fr}.team{grid-template-columns:repeat(2,1fr)}.gal{grid-template-columns:repeat(2,1fr)}form{grid-template-columns:1fr}header{flex-direction:column;gap:10px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="#top">مه‌رو</a>
+  <nav aria-label="منوی اصلی">
+    <a href="#services">خدمات</a><a href="#gallery">نمونه کار</a><a href="#team">تیم</a><a href="#reviews">نظرات</a><a href="#booking">رزرو</a><a href="#contact">تماس</a>
+  </nav>
+</header>
+
+<div class="hero" id="top">
+  <div>
+    <h1>زیبایی آرام،<br>با دست‌های حرفه‌ای</h1>
+    <p>سالن مه‌رو فضایی ساده و آرام برای مراقبت از پوست و مو دارد. هر خدمت با مشاوره شروع می‌شود و با توجه به سلیقه شما انجام می‌شود.</p>
+    <a class="btn" href="#booking">رزرو نوبت</a>
+  </div>
+  <div class="arch" role="img" aria-label="تصویر تزئینی"></div>
+</div>
+
+<section id="services">
+  <h2>خدمات و قیمت‌ها</h2>
+  <p class="lead">قیمت‌ها به تومان و تقریبی هستند؛ قیمت نهایی بعد از مشاوره اعلام می‌شود.</p>
+  <div class="cols">
+    <div><h3>مو</h3><ul class="price">
+      <li><span>کوتاهی و حالت‌دهی</span><span>۴۵۰,۰۰۰</span></li>
+      <li><span>رنگ ریشه</span><span>۹۰۰,۰۰۰</span></li>
+      <li><span>مش و هایلایت</span><span>۲,۵۰۰,۰۰۰</span></li>
+      <li><span>کراتینه</span><span>۳,۲۰۰,۰۰۰</span></li>
+    </ul></div>
+    <div><h3>پوست</h3><ul class="price">
+      <li><span>پاکسازی پوست</span><span>۱,۱۰۰,۰۰۰</span></li>
+      <li><span>هیدرافیشیال</span><span>۱,۶۰۰,۰۰۰</span></li>
+      <li><span>لایه‌برداری ملایم</span><span>۸۵۰,۰۰۰</span></li>
+      <li><span>ماسک آبرسان</span><span>۶۰۰,۰۰۰</span></li>
+    </ul></div>
+    <div><h3>ناخن و آرایش</h3><ul class="price">
+      <li><span>مانیکور</span><span>۴۰۰,۰۰۰</span></li>
+      <li><span>پدیکور</span><span>۵۵۰,۰۰۰</span></li>
+      <li><span>کاشت ناخن</span><span>۱,۴۰۰,۰۰۰</span></li>
+      <li><span>آرایش مجلسی</span><span>۱,۸۰۰,۰۰۰</span></li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>نمونه کارها</h2>
+  <p class="lead">چند نمونه از کارهای اخیر سالن. (در این نسخه نمایشی، به‌جای عکس از رنگ استفاده شده است.)</p>
+  <div class="gal">
+    <div class="tile t1">رنگ مو کاراملی</div><div class="tile t2">آرایش طبیعی</div><div class="tile t3">مش شکلاتی</div>
+    <div class="tile t4">مانیکور فرنچ</div><div class="tile t5">بالیاژ</div><div class="tile t6">مدل موی مجلسی</div>
+  </div>
+</section>
+
+<section id="team">
+  <h2>تیم ما</h2>
+  <p class="lead">متخصص‌هایی که هر روز در سالن کنار شما هستند.</p>
+  <div class="team">
+    <div class="person"><div class="avatar" aria-hidden="true">م</div><b>مهسا رضایی</b><small>مدیر سالن، متخصص رنگ</small></div>
+    <div class="person"><div class="avatar" aria-hidden="true">ن</div><b>نسترن کاظمی</b><small>آرایشگر مو</small></div>
+    <div class="person"><div class="avatar" aria-hidden="true">س</div><b>سارا محمدی</b><small>متخصص پوست</small></div>
+    <div class="person"><div class="avatar" aria-hidden="true">ل</div><b>لیلا احمدی</b><small>ناخن و میکاپ</small></div>
+  </div>
+</section>
+
+<section id="reviews">
+  <h2>نظرات مشتریان</h2>
+  <p class="lead">تجربه کسانی که پیش ما آمده‌اند.</p>
+  <div class="rev">
+    <blockquote><p>رنگ مو دقیقاً همان چیزی شد که می‌خواستم. مشاوره قبل از کار خیلی کمک کرد.</p><footer>الهام، مشتری رنگ مو</footer></blockquote>
+    <blockquote><p>محیط آرام و تمیزی دارد و سر ساعت نوبت می‌دهند. پوستم بعد از هیدرافیشیال بهتر شده.</p><footer>مریم، مشتری پوست</footer></blockquote>
+    <blockquote><p>آرایش عروسی‌ام را اینجا انجام دادم و تا آخر شب ماندگار بود.</p><footer>پرستو، مشتری آرایش</footer></blockquote>
+  </div>
+</section>
+
+<section id="booking">
+  <h2>رزرو نوبت</h2>
+  <p class="lead">فرم را پر کنید؛ برای تأیید نوبت با شما تماس می‌گیریم.</p>
+  <form id="f" novalidate>
+    <label>نام و نام خانوادگی<input id="name" autocomplete="name" required></label>
+    <label>شماره موبایل<input id="phone" inputmode="numeric" autocomplete="tel" placeholder="۰۹۱۲۰۰۰۰۰۰۰" required></label>
+    <label>خدمت<select id="svc"><option value="">انتخاب کنید</option><option>مو</option><option>پوست</option><option>ناخن</option><option>آرایش</option></select></label>
+    <label>تاریخ و ساعت<input id="dt" type="datetime-local"></label>
+    <p id="msg" role="status" class="full"></p>
+    <div class="full"><button class="btn" type="submit">ثبت درخواست نوبت</button></div>
+  </form>
+</section>
+
+<section id="contact">
+  <h2>تماس و آدرس</h2>
+  <div class="contact">
+    <div>
+      <p><b>آدرس:</b> تهران، خیابان ولیعصر، نبش کوچه گلستان، پلاک ۱۲</p>
+      <p><b>تلفن:</b> <span dir="ltr">۰۲۱-۱۲۳۴۵۶۷۸</span></p>
+      <p><b>ساعت کاری:</b> شنبه تا پنجشنبه، ۹ صبح تا ۸ شب</p>
+    </div>
+    <div><p>این سایت یک پروژه نمونه‌کار است و اطلاعات آن فرضی است.</p></div>
+  </div>
+</section>
+</div>
+<footer class="site">© سالن مه‌رو، نمونه‌کار طراحی وب</footer>
+
+<script>
+(function(){
+  var f=document.getElementById('f'),msg=document.getElementById('msg');
+  var fa='۰۱۲۳۴۵۶۷۸۹';
+  function norm(s){return s.replace(/[۰-۹]/g,function(d){return fa.indexOf(d)})}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('name').value.trim();
+    var p=norm(document.getElementById('phone').value.trim());
+    var s=document.getElementById('svc').value;
+    msg.className='';
+    if(!n){msg.className='err';msg.textContent='نام خود را وارد کنید.';return}
+    if(!/^09\d{9}$/.test(p)){msg.className='err';msg.textContent='شماره موبایل باید ۱۱ رقم باشد و با ۰۹ شروع شود.';return}
+    if(!s){msg.className='err';msg.textContent='یک خدمت را انتخاب کنید.';return}
+    msg.className='ok';msg.textContent=n+' عزیز، درخواست نوبت شما ثبت شد. به‌زودی با شما تماس می‌گیریم.';
+    f.reset();
+  });
+})();
+</script>
+</body>
+</html>
